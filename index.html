@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uday Sandeep - Portfolio</title><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff;overflow-x:hidden}
+canvas#dots{position:fixed;inset:0;z-index:0;opacity:.7}
+.wrap{position:relative;z-index:1;max-width:1100px;margin:auto;padding:0 20px}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(0,0,0,.85);display:flex;justify-content:space-between;align-items:center;padding:14px 24px;border-bottom:1px solid #ff1e1e33}
+nav b{color:#ff1e1e;font-size:22px} nav a{color:#fff;text-decoration:none;margin:0 10px;font-size:14px} nav a:hover{color:#ff1e1e}
+.hero{min-height:100vh;display:flex;align-items:center;gap:30px;padding:100px 0 40px}
+.hero h1{font-size:64px;line-height:.95} .hero h1 span{color:#ff1e1e}
+.hero p{color:#bbb;margin:14px 0;line-height:1.6}
+.btn{display:inline-block;background:#ff1e1e;color:#fff;padding:13px 24px;border-radius:30px;text-decoration:none;margin:8px 8px 0 0;font-weight:bold}
+.btn2{display:inline-block;border:1px solid #ff1e1e;color:#fff;padding:13px 24px;border-radius:30px;text-decoration:none;margin:8px 8px 0 0}
+.photo{width:320px;height:380px;object-fit:cover;border-radius:24px;border:3px solid #ff1e1e;box-shadow:0 0 40px #ff1e1e66;flex-shrink:0}
+section{padding:50px 0} h2{font-size:36px;margin-bottom:6px} h2 span{color:#ff1e1e} .sub{color:#999;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#111;border:1px solid #ff1e1e33;border-radius:18px;padding:22px}
+.card h3{margin-bottom:8px} .card p{color:#bbb;line-height:1.6;font-size:15px}
+.tag{display:inline-block;background:#220000;border:1px solid #ff1e1e66;color:#ffb3b3;padding:5px 10px;border-radius:20px;font-size:12px;margin:4px 4px 0 0}
+.card a{color:#ff6b6b;text-decoration:none;font-weight:bold}
+.cert-top{height:70px;background:linear-gradient(135deg,#ff1e1e,#7a0000);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;margin-bottom:14px}
+.road{display:flex;flex-wrap:wrap;gap:10px} .step{background:#111;border:1px solid #ff1e1e44;padding:10px 14px;border-radius:20px;font-size:14px}
+input,textarea{width:100%;padding:13px;margin:8px 0;background:#111;border:1px solid #333;color:#fff;border-radius:10px}
+footer{text-align:center;padding:30px;color:#888;border-top:1px solid #222}
+@media(max-width:800px){
+nav{flex-wrap:wrap;padding:10px 14px} nav div{display:none}
+.hero{flex-direction:column;text-align:center;padding:90px 0 30px;gap:20px}
+.hero h1{font-size:44px;line-height:1}
+.photo{width:220px;height:260px;margin:auto}
+section{padding:36px 0} h2{font-size:28px}
+.grid{grid-template-columns:1fr}
+.card{padding:18px}
+.btn,.btn2{width:100%;text-align:center;padding:13px 0}
+body{overflow-x:hidden}
+}
+@media(max-width:480px){.hero h1{font-size:38px}.photo{width:200px;height:240px}}
+</style></head><body>
+<canvas id="dots"></canvas>
+<nav><b>UDAY <span style="color:#fff">SANDEEP</span></b><div><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#certs">CERTIFICATIONS</a><a href="#roadmap">ROADMAP</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a></div><a href="#contact" style="background:#ff1e1e;padding:9px 16px;border-radius:20px;color:#fff;text-decoration:none;font-weight:bold">Resume</a></nav>
+<div class="wrap">
+<section class="hero" id="home"><div><p style="color:#ff1e1e;letter-spacing:2px">PORTFOLIO • 2026 | OPEN TO QA & IT SUPPORT ROLES</p>
+<h1>UDAY<br><span>SANDEEP</span></h1><p><b>BCA Graduate | Aspiring QA / IT Support Professional</b><br>Fresher passionate about Quality Assurance, IT Support and Data Analysis. I don't claim expertise I don't have — I show honest learning, real projects and steady growth.</p><p><b>Learn • Test • Improve • Grow</b></p>
+<a class="btn" href="https://github.com/UDAYSANDEEP887" target="_blank">GitHub</a><a class="btn2" href="https://www.linkedin.com/in/uday-sandeep-edarada-a741a7341/" target="_blank">LinkedIn</a><a class="btn2" href="mailto:sandeepu826@gmail.com">Email Me</a></div>
+<img class="photo" src="profile.jpg" alt="Uday Sandeep"></section>
+
+<section id="about"><h2>About <span>Me</span></h2><p class="sub">A fresher who is honest about what he knows — and serious about growing.</p>
+<div class="card"><p>I am Uday Sandeep, BCA graduate from Aditya Degree College, Tadepalligudem (2023-2026), CGPA 7.8. I am interested in Software Testing, IT Support, Technical Support and Data Analysis. I learn by doing — cleaning real data, building a real website, and following a QA roadmap step by step.</p><p style="margin-top:12px"><b>Focus:</b> Manual Testing • Bug Reporting • SQL • Python • Data Cleaning</p></div></section>
+
+<section id="skills"><h2>My <span>Skills</span></h2><p class="sub">Grounded. Honest. Growing.</p><div class="grid">
+<div class="card"><h3>Python - Basic</h3><p>Learning • Pandas, Data Cleaning</p><span class="tag">Python</span><span class="tag">Pandas</span></div>
+<div class="card"><h3>C - Basic</h3><p>Learning • Fundamentals</p><span class="tag">C</span></div>
+<div class="card"><h3>HTML / CSS / JS - Basic</h3><p>Learning • Responsive Website</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+<div class="card"><h3>Microsoft Excel</h3><p>Data handling, cleaning, basic analysis</p><span class="tag">Excel</span></div>
+<div class="card"><h3>QA Learning</h3><p>Manual Testing • SDLC / STLC • Test Cases • Bug Reporting • Agile / Jira</p><span class="tag">Manual Testing</span><span class="tag">SDLC</span><span class="tag">STLC</span><span class="tag">Jira</span></div>
+<div class="card"><h3>Next to Learn</h3><p>SQL • Selenium • API / Postman • Java • Git / GitHub</p><span class="tag">SQL - Learning</span><span class="tag">Selenium - Learning</span></div></div></section>
+
+<section id="projects"><h2>Work That <span>Shows</span> The Direction</h2><p class="sub">Real projects, not fake claims.</p><div class="grid">
+<div class="card"><h3>01 • Customer Personality Analysis</h3><p>Python, Pandas, Data Cleaning. Cleaned a real customer dataset — handled missing values, duplicates and inconsistent formats to make data ready for analysis.</p><p style="margin-top:10px"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Data Cleaning</span></p><p style="margin-top:12px"><a href="https://github.com/UDAYSANDEEP887/Task1_Data_Cleaning" target="_blank">View on GitHub →</a></p><p style="font-size:12px;color:#888;margin-top:6px">https://github.com/UDAYSANDEEP887/Task1_Data_Cleaning</p></div>
+<div class="card"><h3>02 • Vijaya Sri Mushroom Farm</h3><p>HTML, CSS, JavaScript. Responsive real website for a mushroom farm, live on GitHub Pages.</p><p style="margin-top:10px"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></p><p style="margin-top:12px"><a href="https://udaysandeep887.github.io/VijayaSri-Mushroom-Farm/" target="_blank">Live Website →</a> &nbsp; <a href="https://github.com/UDAYSANDEEP887" target="_blank">GitHub →</a></p><p style="font-size:12px;color:#888;margin-top:6px">https://udaysandeep887.github.io/VijayaSri-Mushroom-Farm/</p></div></div></section>
+
+<section id="certs"><h2>Proof Of <span>The Work</span></h2><p class="sub">Certificates verified on LinkedIn.</p><div class="grid">
+<div class="card"><div class="cert-top">IBM</div><h3>Getting Started with Artificial Intelligence</h3><p>IBM • AI Fundamentals</p><p style="margin-top:10px"><a href="https://lnkd.in/p/dti8Ri5t" target="_blank">View Certificate →</a></p></div>
+<div class="card"><div class="cert-top">CISCO</div><h3>Python Essentials 1</h3><p>Cisco • Python Basics</p><p style="margin-top:10px"><a href="https://lnkd.in/p/dT-2e-5D" target="_blank">View Certificate →</a></p></div>
+<div class="card"><div class="cert-top">CISCO</div><h3>Python Essentials 2</h3><p>Cisco • Python Intermediate</p><p style="margin-top:10px"><a href="https://lnkd.in/p/dUVWh9Ud" target="_blank">View Certificate →</a></p></div>
+<div class="card"><div class="cert-top">AZ</div><h3>Microsoft Certified: Azure Fundamentals</h3><p>Date: July 22, 2025 • Verify: wM2vs-Fa44</p><p style="margin-top:10px"><a href="https://lnkd.in/p/dKqDeXsy" target="_blank">View Certificate →</a></p></div>
+<div class="card"><div class="cert-top">D</div><h3>Deloitte Australia - Data Analytics Job Simulation</h3><p>July 31, 2026 • Data Analysis + Forensic Technology • Forage</p><p style="margin-top:10px"><a href="https://lnkd.in/p/dzCNWCge" target="_blank">View Certificate →</a></p></div></div></section>
+
+<section id="roadmap"><h2>QA Learning <span>Roadmap</span></h2><p class="sub">Current progress separate from future learning.</p><div class="road"><span class="step">01 Manual Testing</span><span class="step">02 SDLC + STLC</span><span class="step">03 Test Cases + Bug Reporting</span><span class="step">04 Agile + Jira</span><span class="step">05 SQL</span><span class="step">06 Core Java</span><span class="step">07 Selenium</span><span class="step">08 TestNG + POM</span><span class="step">09 Git + GitHub</span><span class="step">10 API + Postman</span><span class="step">11 Rest Assured</span><span class="step">12 Playwright</span><span class="step">13 Cucumber / BDD</span><span class="step">14 Maven + Jenkins / CI-CD</span><span class="step">15 QA Automation</span></div></section>
+
+<section id="education"><h2><span>Education</span></h2><div class="card"><h3>BCA - Bachelor of Computer Applications</h3><p>Aditya Degree College, Tadepalligudem • 2023 - 2026 • CGPA: 7.8</p></div>
+<div class="card" style="margin-top:16px"><h3>Download My Resume</h3><p>Resume PDF - Add your resume.pdf file in same repo to make this download work.</p><p style="margin-top:10px"><a href="resume.pdf" target="_blank">Download Resume →</a></p></div></section>
+
+<section id="contact"><h2>Let's <span>Connect</span></h2><p class="sub">Open to QA / IT Support / Technical Support opportunities.</p><div class="grid"><div class="card"><h3>Contact Details</h3><p><b>Phone:</b> <a href="tel:+919160591682">+91 9160591682</a><br><b>Email:</b> sandeepu826@gmail.com<br><b>GitHub:</b> <a href="https://github.com/UDAYSANDEEP887" target="_blank">UDAYSANDEEP887</a><br><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/uday-sandeep-edarada-a741a7341/" target="_blank">Uday Sandeep</a></p></div>
+<div class="card"><h3>Send Message</h3><input placeholder="Your Name"><input placeholder="Your Email"><textarea rows="3" placeholder="Your Message"></textarea><a class="btn" href="mailto:sandeepu826@gmail.com">Send via Email</a></div></div></section>
+</div><footer><b>Uday Sandeep</b><br>BCA Graduate • QA / IT Support Aspirant<br>Learn • Test • Improve • Grow<br><br>Phone +91 9160591682 • Email sandeepu826@gmail.com</footer>
+<script>
+var c=document.getElementById('dots'),x=c.getContext('2d');function rs(){c.width=innerWidth;c.height=innerHeight}rs();addEventListener('resize',rs);
+var dots=[];for(var i=0;i<70;i++){dots.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2+1,s:Math.random()*.6+.2,o:Math.random()*.8+.2})}
+function anim(){x.clearRect(0,0,c.width,c.height);dots.forEach(function(d){d.y-=d.s;if(d.y<0){d.y=innerHeight;d.x=Math.random()*innerWidth}x.beginPath();x.arc(d.x,d.y,d.r,0,Math.PI*2);x.fillStyle='rgba(255,30,30,'+d.o+')';x.fill()});requestAnimationFrame(anim)}anim();
+</script></body></html>
